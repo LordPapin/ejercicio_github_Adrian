@@ -5,3 +5,4 @@
 
 
 ["dialogoNPC-NO"]
+["dialogoNPC-SI"]
