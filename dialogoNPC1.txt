@@ -3,9 +3,8 @@
 "¿quieres jugar?"
 
 
-["dialogoNPC-SI"]
-
 
 
 ["dialogoNPC-NO"]
+["dialogoNPC-SI"]
 
