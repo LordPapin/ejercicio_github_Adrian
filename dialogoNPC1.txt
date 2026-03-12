@@ -2,4 +2,7 @@
 "bienvenido"
 "¿quieres jugar?"
 
+
+
+["dialogoNPC-NO"]
 ["dialogoNPC-SI"]
